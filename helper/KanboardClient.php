@@ -42,6 +42,7 @@ class KanboardClient
                 'Content-Type: application/json',
                 'Content-Length: ' . strlen($json)
             ],
+			CURLOPT_SSL_OPTIONS => CURLSSLOPT_NATIVE_CA,
             CURLOPT_USERPWD => "{$this->username}:{$this->token}"
         ]);
         
